@@ -166,8 +166,13 @@ export default function MissionView() {
         {/* Feature/Image Block 1 */}
         <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
           <div className="aspect-video bg-slate-200 rounded-2xl flex items-center justify-center text-slate-400">
-            {/* INSERT IMAGE HERE */}
-            [Project Action Shot]
+            <div className="aspect-video rounded-2xl overflow-hidden">
+              <img
+                src="/photos/Rocket Tour.jpg"
+                alt="Students working on a project"
+                className="w-full h-full object-cover"
+              />
+            </div>
           </div>
           <div className="space-y-6">
             <h2 className="text-2xl font-bold text-slate-900">Our Purpose & Vision</h2>
@@ -198,8 +203,13 @@ export default function MissionView() {
             </p>
           </div>
           <div className="aspect-video bg-slate-200 rounded-2xl order-1 md:order-2 flex items-center justify-center text-slate-400">
-            {/* INSERT IMAGE HERE */}
-            [Community/Collaborative Shot]
+            <div className="aspect-video rounded-2xl overflow-hidden">
+              <img
+                src="/photos/worksession.JPG"
+                alt="Students working on a project"
+                className="w-full h-full object-cover"
+              />
+            </div>
           </div>
         </div>
 
