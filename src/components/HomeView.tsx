@@ -78,7 +78,7 @@ export default function HomeView({ setActiveTab, setSelectedProject }: HomeViewP
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-6 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto font-sans leading-relaxed"
           >
-            From designing custom environmental sensor rovers to developing the Maker³ student satellite software, we build real hardware, real software, and real community leaders.
+            From supporting student makers to developing the Maker³ student satellite, Fremont Student Makers creates real hardware, real software, and real community leaders.
           </motion.p>
 
           <motion.div
