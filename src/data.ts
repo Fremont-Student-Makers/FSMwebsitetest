@@ -12,6 +12,7 @@ export interface Project {
   subtitle: string;
   description: string;
   longDescription: string;
+  website?: string;
   image: string;
   category: 'maker' | 'community' | 'future';
   tags: string[];
@@ -117,6 +118,7 @@ export const PROJECTS: Project[] = [
     image:
       `${import.meta.env.BASE_URL}photos/Untitled_Artwork.png`,
     category: 'maker',
+    website: 'https://untitledrocketry.fremontstudentmakers.org',
     tags: [
       'Aerospace',
       'Rocketry',
@@ -141,6 +143,7 @@ export const PROJECTS: Project[] = [
     image:
       `${import.meta.env.BASE_URL}photos/MakerSat.jpg`,
     category: 'maker',
+    website: 'https://makersat.fremontstudentmakers.org',
     tags: [
       'CubeSat',
       'Embedded Systems',
@@ -164,6 +167,7 @@ export const PROJECTS: Project[] = [
     image:
       `${import.meta.env.BASE_URL}photos/take3.png`,
     category: 'community',
+    website: 'https://take3.fremontstudentmakers.org',
     tags: [
       'FTC',
       'Robotics',
@@ -187,6 +191,7 @@ export const PROJECTS: Project[] = [
     image:
       `${import.meta.env.BASE_URL}photos/ihsmakerclublogo.png`,
     category: 'community',
+    website: 'https://ihsmakers.fremontstudentmakers.org',
     tags: [
       'CAD',
       'Prototyping',

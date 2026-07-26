@@ -266,7 +266,18 @@ export default function ProjectsView({ selectedProjectId, setSelectedProjectId }
                   )}
 
                   {/* Modal Footer */}
-                  <div className="pt-3 border-t border-slate-100 flex justify-end">
+                  <div className="pt-3 border-t border-slate-100 flex justify-between">
+                    {selectedProject.website && (
+                      <a
+                        href={selectedProject.website}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-lg transition-colors"
+                      >
+                        Visit Website →
+                      </a>
+                    )}
+
                     <button
                       onClick={() => setSelectedProjectId(null)}
                       className="px-4 py-2 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700 rounded-lg transition-colors cursor-pointer"
