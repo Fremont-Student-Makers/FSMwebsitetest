@@ -100,9 +100,6 @@ export default function ContactView() {
               <p className="text-xs text-slate-500 leading-relaxed">
                 We are actively looking for professional engineers (hardware, software, robotics, electronics) to join our design review panels. Adult mentors oversee hardware integrations and project safety.
               </p>
-              <div className="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1.5 rounded border border-emerald-100">
-                ★ All volunteers undergo mandatory background clearance.
-              </div>
             </div>
 
             {/* Sponsor Inquiry Information */}

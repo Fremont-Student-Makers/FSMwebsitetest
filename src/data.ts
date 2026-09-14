@@ -241,17 +241,13 @@ export const LEADERSHIP: TeamMember[] = [
 export const FAQS: FAQItem[] = [
   {
     question: 'How do I join Fremont Student Makers?',
-    answer: 'Any student aged 12-18 in the Fremont area can join! Sign ups open at the start of each semester. No prior experience is required—we train you on CAD, safety, coding, and electronics from scratch. Click "Join Us" on the contact page or attend our next welcome meeting.',
+    answer: 'Reach out to our branches and apply to join! Each branch has its own application process and requirements. Check out our their websites or social media for the latest information on how to get involved.',
     category: 'general',
   },
-  {
-    question: 'Does it cost money to participate?',
-    answer: 'No! As a 501(c)(3) nonprofit, we are funded entirely by corporate sponsors, municipal grants, and private donations. We supply all materials, electronics, and lab tools at zero cost to our members.',
-    category: 'general',
-  },
+  
   {
     question: 'Where do you meet and build?',
-    answer: 'We meet every Saturday from 10:00 AM to 3:00 PM at our Student Workshop. Members collaborate here on robotics, microcontrollers, and 3D printing design.',
+    answer: 'Each branch has its own regular meetings. Check on their socials and websites for the latest schedule.',
     category: 'general',
   },
   {
