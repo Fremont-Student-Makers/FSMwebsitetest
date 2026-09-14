@@ -73,8 +73,15 @@ export default function UpdatesView() {
   const [notification, setNotification] = useState<string | null>(null);
 
   // Initialize and load articles from localStorage (synced with the home page)
-  useEffect(() => {
-    const saved = localStorage.getItem('fsm_news_articles');
+  // Initialize and load articles from localStorage (synced with the home page)
+useEffect(() => {
+  // Load Instagram's embed script
+  const script = document.createElement('script');
+  script.src = 'https://www.instagram.com/embed.js';
+  script.async = true;
+  document.body.appendChild(script);
+
+  const saved = localStorage.getItem('fsm_news_articles');
     if (saved) {
       setArticles(JSON.parse(saved));
     } else {
@@ -131,6 +138,10 @@ We would like to extend our sincere appreciation to the teachers and administrat
       setArticles(seeded);
       localStorage.setItem('fsm_news_articles', JSON.stringify(seeded));
     }
+    // Clean up the Instagram script when the component unmounts
+    return () => {
+    document.body.removeChild(script);
+    };
   }, []);
 
   // Handle Admin Passcode Login
@@ -765,6 +776,62 @@ We would like to extend our sincere appreciation to the teachers and administrat
             </div>
           )}
         </AnimatePresence>
+
+                {/* Social Media Embeds */}
+        <div className="mt-16 pt-10 border-t border-slate-200">
+          <div className="text-center mb-6">
+            <span className="text-xs font-semibold text-blue-600 uppercase tracking-widest bg-blue-50 px-3.5 py-1.5 rounded-full border border-blue-100">
+              Follow Us
+            </span>
+
+            <h3 className="text-xl font-display font-bold text-slate-900 mt-4">
+              Connect With Us
+            </h3>
+
+            <p className="text-xs text-slate-500 mt-2 max-w-md mx-auto leading-relaxed">
+              Stay updated with the latest student maker content, workshop schedules, and project highlights.
+            </p>
+          </div>
+
+          {/* Instagram Embed */}
+          <div className="mx-auto max-w-lg flex justify-center">
+            <blockquote
+              className="instagram-media"
+              data-instgrm-permalink="https://www.instagram.com/fremontstudentmakers/"
+              data-instgrm-version="14"
+              style={{
+                background: '#FFF',
+                border: 0,
+                borderRadius: '3px',
+                boxShadow:
+                  '0 0 1px 0 rgba(0,0,0,0.5), 0 1px 10px 0 rgba(0,0,0,0.15)',
+                margin: '1px',
+                maxWidth: '540px',
+                minWidth: '326px',
+                padding: 0,
+                width: 'calc(100% - 2px)',
+              }}
+            >
+              <div style={{ padding: '16px' }}>
+                <a
+                  href="https://www.instagram.com/fremontstudentmakers/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    color: '#3897f0',
+                    fontFamily: 'Arial, sans-serif',
+                    fontSize: '14px',
+                    fontWeight: 600,
+                    textDecoration: 'none',
+                  }}
+                >
+                  View Fremont Student Makers on Instagram
+                </a>
+              </div>
+            </blockquote>
+          </div>
+        </div>
+
 
         {/* Subtle Staff Footer Link */}
         <div className="mt-16 pt-8 border-t border-slate-200/85 text-center flex flex-col items-center justify-center gap-2">

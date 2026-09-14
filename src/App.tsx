@@ -4,7 +4,6 @@ import MissionView from './components/MissionView';
 import StoryView from './components/StoryView';
 import ProjectsView from './components/ProjectsView';
 import UpdatesView from './components/UpdatesView';
-import ResourcesView from './components/ResourcesView';
 import ContactView from './components/ContactView';
 import { Compass, Menu, X, Cpu, MapPin, Mail, Github, Linkedin, MessageSquare, ChevronUp } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
@@ -87,7 +86,6 @@ export default function App() {
     { id: 'story', label: 'Story' },
     { id: 'projects', label: 'Projects' },
     { id: 'updates', label: 'Updates' },
-    { id: 'resources', label: 'Resources' },
     { id: 'contact', label: 'Contact' },
   ];
 
@@ -116,8 +114,6 @@ export default function App() {
         );
       case 'updates':
         return <UpdatesView />;
-      case 'resources':
-        return <ResourcesView />;
       case 'contact':
         return <ContactView />;
       default:
