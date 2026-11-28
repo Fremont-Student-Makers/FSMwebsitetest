@@ -1,12 +1,21 @@
-import tailwindcss from '@tailwindcss/vite';
-import react from '@vitejs/plugin-react';
 import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
     base: '/',
-    plugins: [react(), tailwindcss()],
+    build: {
+      rollupOptions: {
+        input: {
+          home: path.resolve(__dirname, 'index.html'),
+          mission: path.resolve(__dirname, 'mission.html'),
+          story: path.resolve(__dirname, 'story.html'),
+          projects: path.resolve(__dirname, 'projects.html'),
+          updates: path.resolve(__dirname, 'updates.html'),
+          contact: path.resolve(__dirname, 'contact.html'),
+        },
+      },
+    },
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

@@ -5,4 +5,9 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url><loc>https://fremontstudentmakers.org/mission.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fremontstudentmakers.org/story.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fremontstudentmakers.org/projects.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fremontstudentmakers.org/updates.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fremontstudentmakers.org/contact.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
