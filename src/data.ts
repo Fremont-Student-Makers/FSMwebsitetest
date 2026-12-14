@@ -14,6 +14,10 @@ export interface Project {
   longDescription: string;
   website?: string;
   image: string;
+  galleries?: {
+    title: string;
+    photos: { src: string; alt: string }[];
+  }[];
   category: 'maker' | 'community' | 'future';
   tags: string[];
   metrics?: { label: string; value: string }[];
@@ -117,6 +121,24 @@ export const PROJECTS: Project[] = [
       'Untitled Rocketry gives students hands-on experience designing, building, and launching high-powered model rockets. Members work on mechanical design, simulations, 3D printing, recovery systems, electronics, and flight testing.',
     image:
       `${import.meta.env.BASE_URL}photos/Untitled_Artwork.png`,
+    galleries: [
+      {
+        title: 'Launch Day',
+        photos: [
+          { src: `${import.meta.env.BASE_URL}photos/rocketrylaunchday1.webp`, alt: 'Rocket on the launch pad at launch day' },
+          { src: `${import.meta.env.BASE_URL}photos/rocketrylaunchday2.webp`, alt: 'Student rocketry team at launch day' },
+          { src: `${import.meta.env.BASE_URL}photos/rocketrylaunchday3.webp`, alt: 'Rocket launch day preparation' },
+          { src: `${import.meta.env.BASE_URL}photos/rocketrylaunchday4.webp`, alt: 'Rocket launch day team activity' },
+        ],
+      },
+      {
+        title: 'Team Meetings',
+        photos: [
+          { src: `${import.meta.env.BASE_URL}photos/rocketrymeeting1.webp`, alt: 'Rocketry team meeting' },
+          { src: `${import.meta.env.BASE_URL}photos/rocketrymeeting2.webp`, alt: 'Rocketry members collaborating at a meeting' },
+        ],
+      },
+    ],
     category: 'maker',
     website: 'https://untitledrocketry.fremontstudentmakers.org',
     tags: [
@@ -190,6 +212,16 @@ export const PROJECTS: Project[] = [
       'Irvington Maker Club introduces students to engineering through CAD modeling, fabrication, design challenges, and collaborative projects.',
     image:
       `${import.meta.env.BASE_URL}photos/ihsmakerclublogo.png`,
+    galleries: [
+      {
+        title: 'Club Meetings',
+        photos: [
+          { src: `${import.meta.env.BASE_URL}photos/meeting1.webp`, alt: 'Irvington Maker Club meeting photo 1' },
+          { src: `${import.meta.env.BASE_URL}photos/meeting2.webp`, alt: 'Irvington Maker Club meeting photo 2' },
+          { src: `${import.meta.env.BASE_URL}photos/meeting3.webp`, alt: 'Irvington Maker Club meeting photo 3' },
+        ],
+      },
+    ],
     category: 'community',
     website: 'https://ihsmakers.fremontstudentmakers.org',
     tags: [

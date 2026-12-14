@@ -252,6 +252,25 @@ export default function ProjectsView({ selectedProjectId, setSelectedProjectId }
                     </div>
                   </div>
 
+                  {selectedProject.galleries?.map((gallery) => (
+                    <div key={gallery.title} className="space-y-3">
+                      <h4 className="text-slate-900 font-bold text-sm border-b border-slate-100 pb-1.5">
+                        {gallery.title}
+                      </h4>
+                      <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                        {gallery.photos.map((photo) => (
+                          <img
+                            key={photo.src}
+                            src={photo.src}
+                            alt={photo.alt}
+                            className="w-full h-32 sm:h-40 object-cover rounded-xl border border-slate-200"
+                            loading="lazy"
+                          />
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+
                   {/* Program Operations Flow for Makers */}
                   {selectedProject.category === 'maker' && (
                     <div className="p-4 bg-blue-50/50 rounded-xl border border-blue-200/80">
